@@ -1,0 +1,14 @@
+modal
+matplotlib 
+pandas 
+seaborn 
+scikit-learn 
+openpyxl
+torch>=2.0.0,<2.6.0
+torchvision
+biopython
+pip>=23.0
+setuptools>=65.0
+wheel>=0.38.0   
+cython
+packaging
